@@ -144,11 +144,11 @@ Notes
     thumb_kb = f"{os.path.getsize(thumb) // 1024} kB" if os.path.exists(thumb) else "run thumbnail.py first"
     open(f"{OUT}/CHECKLIST.md", "w").write(f"""# YouTube upload checklist: goal net film
 
-STATE (2026-12-28): final render, {total:.2f} s, 1920x1080, 60 fps, stereo AAC, `{FILM}`.
+STATE (2026-12-28): final render, {total:.2f} s, 1920x1080, 60 fps, stereo AAC, `{os.path.basename(FILM)}`.
 Five shots at 26 / 20 / 9 / 22 / 24 m/s, each live then in slow motion.
 
 Before you upload
-- [ ] Video: `{FILM}`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
+- [ ] Video: `{os.path.basename(FILM)}`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
 - [ ] Thumbnail: `thumbnail.jpg` (1280x720, {thumb_kb}; the limit is 2 MB). Two other headline treatments are in `alternates/`.
 - [ ] Title: first line of `title.txt`. Description: `description.txt` (chapters are in it). Tags: `tags.txt`.
 - [ ] Repo link in the description: https://github.com/bstudios32/net-goal-physics . Open it in a private window before publishing to check it is public.

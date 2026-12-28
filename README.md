@@ -12,16 +12,15 @@ out, and the counter is how far the net has gone from its hanging shape: 105 cm.
 
 | | Shot | Speed | Net pushed |
 | --- | --- | --- | --- |
-| <img src="docs/stills/shot1.jpg" width="260"> | Driven into the top corner | 26 m/s (94 km/h) | 105 cm |
-| <img src="docs/stills/shot2.jpg" width="260"> | Low drive, centre | 20 m/s (72 km/h) | 84 cm |
-| <img src="docs/stills/shot3.jpg" width="260"> | Soft finish under the bar | 9 m/s (32 km/h) | 28 cm |
-| <img src="docs/stills/shot4.jpg" width="260"> | Side netting, wide angle | 22 m/s (79 km/h) | 30 cm sideways |
-| <img src="docs/stills/shot5.jpg" width="260"> | In off the crossbar | 24 m/s (86 km/h) | 52 cm |
+| <img src="docs/net-top-corner.gif" width="300" alt="Shot 1 in slow motion"> | Driven into the top corner | 26 m/s (94 km/h) | 105 cm |
+| <img src="docs/net-low-drive.gif" width="300" alt="Shot 2 in slow motion"> | Low drive, centre | 20 m/s (72 km/h) | 84 cm |
+| <img src="docs/net-soft-finish.gif" width="300" alt="Shot 3 in slow motion"> | Soft finish under the bar | 9 m/s (32 km/h) | 28 cm |
+| <img src="docs/net-side-netting.gif" width="300" alt="Shot 4 in slow motion"> | Side netting, wide angle | 22 m/s (79 km/h) | 30 cm sideways |
+| <img src="docs/net-crossbar.gif" width="300" alt="Shot 5 in slow motion"> | In off the crossbar | 24 m/s (86 km/h) | 52 cm |
 
 Each shot plays live at full speed, then again in slow motion (half speed in, 0.18x through the hit, half speed
-out). The stills are that slow-motion moment; the counter on screen is the simulation's own depth.
-
-![Shot 5, in off the crossbar, in slow motion](docs/net-crossbar.gif)
+out). The loops above are the replays; the counter on screen is the simulation's own depth. Full-size stills are in
+[`docs/stills`](docs/stills).
 
 ## Run it
 

@@ -16,11 +16,13 @@ STILLS = os.path.join(DOCS, "stills")
 
 # (shot number, seconds into the film) - the replay of each shot, at its deepest push
 FRAMES = [(1, 5.40), (2, 12.20), (3, 19.80), (4, 26.70), (5, 33.40)]
-# (name, start seconds, length seconds, width, fps, colours): the two replays that read best as a loop.
+# (name, start seconds, length seconds, width, fps, colours): one slow-motion replay per shot.
 # Each replay is cut into the film with a 0.7 s "PEIL 28" wipe that ends 0.35 s after the cut, so start after it:
-# shot 1 hits the net at 4.45 s, shot 5 hits the bar at 31.85 s and the net at 32.50 s.
-GIFS = [("net-top-corner", 4.02, 3.2, 480, 15, 64), ("net-crossbar", 31.42, 3.6, 440, 14, 48)]
-DITHER = "none"     # the twine is thin, so the pixels and the colours matter more than dithering; about 2 MB a GIF
+# the nets are hit at 4.45, 11.15, 18.54 and 25.34 s; shot 5 hits the bar at 31.85 s and the net at 32.50 s.
+GIFS = [("net-top-corner", 4.02, 3.2, 480, 15, 128), ("net-low-drive", 10.72, 3.2, 440, 14, 128),
+        ("net-soft-finish", 18.10, 3.2, 440, 14, 128), ("net-side-netting", 24.90, 3.2, 440, 14, 128),
+        ("net-crossbar", 31.42, 3.6, 440, 14, 128)]
+DITHER = "none"     # the twine is thin, so the pixels and the colours matter more than dithering; about 2 to 3 MB a GIF
 
 
 def stills():
