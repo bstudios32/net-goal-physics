@@ -3,6 +3,26 @@
 The goal-net physics from Peil 28 as a small Python package. No game engine needed.
 `render.py` turns it into a film: five shots, each live and then in slow motion, with sound.
 
+![Shot 1, 26 m/s into the top corner, in slow motion](docs/net-top-corner.gif)
+
+*Shot 1, 26 m/s into the top corner. In the slow-motion replays the twine turns gold where the ball is pushing it
+out, and the counter is how far the net has gone from its hanging shape: 105 cm.*
+
+## The five shots
+
+| | Shot | Speed | Net pushed |
+| --- | --- | --- | --- |
+| <img src="docs/stills/shot1.jpg" width="260"> | Driven into the top corner | 26 m/s (94 km/h) | 105 cm |
+| <img src="docs/stills/shot2.jpg" width="260"> | Low drive, centre | 20 m/s (72 km/h) | 84 cm |
+| <img src="docs/stills/shot3.jpg" width="260"> | Soft finish under the bar | 9 m/s (32 km/h) | 28 cm |
+| <img src="docs/stills/shot4.jpg" width="260"> | Side netting, wide angle | 22 m/s (79 km/h) | 30 cm sideways |
+| <img src="docs/stills/shot5.jpg" width="260"> | In off the crossbar | 24 m/s (86 km/h) | 52 cm |
+
+Each shot plays live at full speed, then again in slow motion (half speed in, 0.18x through the hit, half speed
+out). The stills are that slow-motion moment; the counter on screen is the simulation's own depth.
+
+![Shot 5, in off the crossbar, in slow motion](docs/net-crossbar.gif)
+
 ## Run it
 
     pip install numpy opencv-python pillow imageio-ffmpeg
@@ -11,6 +31,7 @@ The goal-net physics from Peil 28 as a small Python package. No game engine need
 
 `python render.py --stills out/` draws one frame per shot, for quick changes.
 `python sim.py` prints the numbers with no pictures.
+`python media.py` rebuilds the stills and GIFs in `docs/` from the finished film.
 
 For the YouTube upload: `python thumbnail.py` redraws `upload/thumbnail.jpg` (plus two alternates) from the
 simulation, and `python youtube_pack.py` rewrites the title, description with chapters, tags, pinned comment and
@@ -27,6 +48,7 @@ checklist in `upload/` from the edit. Re-run the pack after any change to the fi
 - `render.py`: the pictures. Twine is shaded by how far it has bent. In replays it turns gold where it is pushed out.
 - `sound.py`: the sound. Each hit plays at the moment, speed and side the simulation gives it.
 - `thumbnail.py`, `youtube_pack.py`: the upload pack in `upload/` (thumbnail, title, description, chapters, tags).
+- `media.py`: the stills and GIFs in `docs/`, cut from the film for this page.
 
 To add a shot, add an entry to `SCENARIOS` in `sim.py` and a camera to `REPLAY` and `LIVES` in `render.py`.
 
