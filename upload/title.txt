@@ -1,0 +1,11 @@
+RECOMMENDED (74 characters):
+Goal Net Physics in Slow Motion: 5 Shots, One Piece of Cloth (Python Port)
+
+ALTERNATIVES
+How a Goal Net Catches a 26 m/s Shot: Slow-Motion Cloth Physics in Python
+One Piece of Cloth, Five Shots: Goal Net Physics, No Game Engine
+I Ported My Game's Goal Net Physics to Python - Five Shots in Slow Motion
+
+Notes: keep it under 100 characters. The thumbnail already carries "26 m/s, TOP CORNER / NET BENDS 105 cm",
+so the title does not repeat the numbers; it carries the subject (goal net physics), the format (slow motion,
+five shots) and the hook (plain Python, no engine).

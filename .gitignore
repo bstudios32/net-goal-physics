@@ -1,0 +1,7 @@
+sounds/mixkit/
+__pycache__/
+*.mp4
+*.wav
+!sounds/cc0/*.wav
+v1/
+render.log

@@ -1,0 +1,50 @@
+Five shots at a goal net, each at full speed and then in slow motion from its own camera: 26 m/s into the top corner, a low drive, a soft finish, side netting, and one in off the crossbar.
+
+Nothing here is filmed or keyframed. The net is one piece of cloth solved with Verlet integration at 120 steps a second, the ball pushes it and is caught by it, and every frame is drawn in Python with numpy and OpenCV. No game engine.
+
+WHAT THE FIVE SHOTS DO
+- 26 m/s (94 km/h), 2 m up inside the far post: the back net takes 105 cm, the deepest of the five
+- 20 m/s (72 km/h), low and central: 84 cm, and the ball drops straight down off the pocket
+- 9 m/s (32 km/h), dropping under the bar: only 28 cm, and the ball drops dead and settles at the back of the net
+- 22 m/s (79 km/h), wide from the right: the side netting gives 30 cm sideways
+- 24 m/s (86 km/h), rising: the crossbar turns it down, it still reaches the net at 21.5 m/s half a metre off the ground, and the net takes 52 cm
+
+HOW IT WORKS
+- The net: back, roof and both sides are one Verlet cloth (29 x 18 points on the back; the roof and each side are 8 steps deep). Twine is a distance constraint, and each pass takes back 8% of the over-length, two passes a step, so a 26 m/s shot cannot blow it up. The panels share their edge points, so a ripple crosses from the back net into the roof and the sides.
+- The ball: the fabric is elastic, damped gently going in and hard on the way out; an impact kick and a ring around the ball push the twine out, the twine is drawn in under the ball and sprung back when the ball leaves the pocket. Shots over 18 m/s also throw a wave into the roof and sides.
+- The woodwork: the posts and crossbar are tubes and 62% of the speed into one comes back, which is what puts the last ball in off the bar.
+- The film: 60 fps at 1920x1080. Each replay eases from half speed to 0.18x through the hit and back out. Twine is shaded by how far it has bent, and in the replays it turns gold where the ball is pushing it out.
+- The sound: real recordings only, no synthetic layers. Every hit is cut to the simulation's own event list, so the moment, the speed and the side come from the simulation.
+
+HONEST NOTES
+- The goal frame is soccer style: two uprights that stop at the crossbar. The game this comes from has full-height posts.
+- The woodwork bounce is a simple version written for this film, not the game's code.
+- Not included: players pushing the net, wind sway, and the woodwork shaking.
+- Known limit, also in the game: a ball resting at ground level in a rear corner can show through the twine.
+
+THE CODE
+The net physics is a small Python package, no engine needed:
+- netcloth.py  the net
+- sim.py       the ball, and how it pushes the net and is caught by it
+- track.py     keeps every step of a shot, and holds the edit
+- render.py    the pictures
+- sound.py     the sound
+
+    pip install numpy opencv-python pillow imageio-ffmpeg
+    python render.py out.mp4        # JOBS=4 uses more processes
+    python sim.py                   # the numbers, no pictures
+
+It is a numpy port of the goal-net code in the Peil 28 GAA game (Unity C#: NetCloth.cs, GoalNet.cs, NetSide.cs, NetBox.cs).
+[repo link: paste the GitHub URL here before publishing, or delete this line]
+
+CREDITS
+Sounds: Mixkit (mixkit.co), used in the film and not redistributed; CC0 stand-ins by Kenney (kenney.nl) and adbertiser-sfx.
+Fonts: Roboto, by Google (Apache 2.0).
+Made by B_______ Studios.
+
+CHAPTERS
+0:00 Title, and 26 m/s into the top corner: live, then slow motion
+0:10 Low drive at 20 m/s, and a soft finish under the bar
+0:22 Side netting at 22 m/s, and in off the crossbar
+
+#GoalNet #PhysicsSimulation #Python

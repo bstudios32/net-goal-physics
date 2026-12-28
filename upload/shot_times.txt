@@ -1,0 +1,15 @@
+Film: 38.08 s, 60 fps, 1920x1080. Title card 1.7 s, end card 1.9 s.
+Every shot plays live at full speed, then again in slow motion (half speed in, 0.18x through the hit).
+These are NOT chapters: each is under 10 s, so do NOT paste them into the description or YouTube will
+drop the chapters. They are here for cards, end screens and posts you write by hand.
+
+ 0:02  shot 1: driven into the top corner (live)
+ 0:04  shot 1: driven into the top corner (replay)
+ 0:08  shot 2: low drive, centre (live)
+ 0:10  shot 2: low drive, centre (replay)
+ 0:15  shot 3: soft finish under the bar (live)
+ 0:18  shot 3: soft finish under the bar (replay)
+ 0:22  shot 4: side netting, wide angle (live)
+ 0:25  shot 4: side netting, wide angle (replay)
+ 0:29  shot 5: in off the crossbar (live)
+ 0:31  shot 5: in off the crossbar (replay)
