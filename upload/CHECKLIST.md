@@ -7,7 +7,7 @@ Before you upload
 - [ ] Video: `../goal-net-peil28.mp4`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
 - [ ] Thumbnail: `thumbnail.jpg` (1280x720, 229 kB; the limit is 2 MB). Two other headline treatments are in `alternates/`.
 - [ ] Title: first line of `title.txt`. Description: `description.txt` (chapters are in it). Tags: `tags.txt`.
-- [ ] Repo link in the description: https://github.com/bstudios32/goal-net-physics . Open it in a private window before publishing to check it is public.
+- [ ] Repo link in the description: https://github.com/bstudios32/net-goal-physics . Open it in a private window before publishing to check it is public.
 - [ ] There is no narration, so there is nothing to caption: leave captions off (auto-captions will be empty).
 - [ ] Mixkit clips are licensed for use in a video and must not be passed on: never upload `sounds/mixkit`.
 - [ ] Altered or synthetic content question: a simulation, not real footage, and no real people or voices. Answer no.
