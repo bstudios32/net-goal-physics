@@ -1,11 +1,18 @@
-RECOMMENDED (74 characters):
-Goal Net Physics in Slow Motion: 5 Shots, One Piece of Cloth (Python Port)
+RECOMMENDED (60 characters):
+A Goal Net Is One Piece of Cloth — Five Shots in Slow Motion
 
-ALTERNATIVES
-How a Goal Net Catches a 26 m/s Shot: Slow-Motion Cloth Physics in Python
-One Piece of Cloth, Five Shots: Goal Net Physics, No Game Engine
-I Ported My Game's Goal Net Physics to Python - Five Shots in Slow Motion
+ALTERNATIVES, in order (6)
+1. Watch a Goal Net Absorb 94 km/h in Slow Motion  (46)
+2. Why a Top-Corner Shot Moves the Whole Net (Slow-Motion Physics)  (63)
+3. One Piece of Cloth: the Physics of a Goal Net in Slow Motion  (60)
+4. I Rebuilt My Game's Goal Net Physics in Python — Five Shots at 0.18×  (68)
+5. Goal Net Physics, No Game Engine: Five Shots in Slow Motion  (59)
+6. What 0.18× Speed Shows You About a Goal Net  (43)
 
-Notes: keep it under 100 characters. The thumbnail already carries "26 m/s, TOP CORNER / NET BENDS 105 cm",
-so the title does not repeat the numbers; it carries the subject (goal net physics), the format (slow motion,
-five shots) and the hook (plain Python, no engine).
+Notes
+- Keep it under 100 characters, and put the hook inside the first 30 to 35: a phone cuts the rest.
+- The thumbnail already says "26 m/s, TOP CORNER / NET BENDS 105 cm", so the title owns the surprise (the whole
+  net is one piece of cloth) and the format, not the numbers. Alternative 1 is the exception: 94 km/h is the same
+  shot in the unit a football viewer thinks in, so it reads as new information.
+- "My game" in alternative 4 is honest: the physics is a port of the Peil 28 goal net.
+- Change one thing at a time (title or thumbnail, never both) and compare click-through in Studio after a week.

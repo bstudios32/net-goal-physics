@@ -17,4 +17,4 @@ Build it again after any change to the film:
     python thumbnail.py            # redraws the pictures from the simulation (about a minute)
     python youtube_pack.py         # rewrites the text files from track.py's timeline
 
-The film itself stays at `../goal-net-peil28.mp4` (not copied here).
+The film itself stays where it was rendered, `../goal-net-peil28.mp4` in the project (not copied here).

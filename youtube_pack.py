@@ -36,7 +36,16 @@ def chapters_from_timeline():
     return marks, total / FPS, cuts
 
 
-TITLE = "Goal Net Physics in Slow Motion: 5 Shots, One Piece of Cloth (Python Port)"
+TITLE = "A Goal Net Is One Piece of Cloth — Five Shots in Slow Motion"
+
+ALT_TITLES = [
+    "Watch a Goal Net Absorb 94 km/h in Slow Motion",
+    "Why a Top-Corner Shot Moves the Whole Net (Slow-Motion Physics)",
+    "One Piece of Cloth: the Physics of a Goal Net in Slow Motion",
+    "I Rebuilt My Game's Goal Net Physics in Python — Five Shots at 0.18×",
+    "Goal Net Physics, No Game Engine: Five Shots in Slow Motion",
+    "What 0.18× Speed Shows You About a Goal Net",
+]
 
 TAGS = ("goal net physics, goal net, cloth simulation, verlet integration, verlet cloth, soft body physics, "
         "python physics, python simulation, numpy, opencv, slow motion, slow motion football, football physics, "
@@ -107,17 +116,20 @@ def main():
 
     open(f"{OUT}/description.txt", "w").write(DESCRIPTION.replace("{chapters}", chapters) + "\n")
     open(f"{OUT}/chapters.txt", "w").write(chapters + "\n")
+    alts = "\n".join(f"{i}. {t}  ({len(t)})" for i, t in enumerate(ALT_TITLES, 1))
     open(f"{OUT}/title.txt", "w").write(f"""RECOMMENDED ({len(TITLE)} characters):
 {TITLE}
 
-ALTERNATIVES
-How a Goal Net Catches a 26 m/s Shot: Slow-Motion Cloth Physics in Python
-One Piece of Cloth, Five Shots: Goal Net Physics, No Game Engine
-I Ported My Game's Goal Net Physics to Python - Five Shots in Slow Motion
+ALTERNATIVES, in order ({len(ALT_TITLES)})
+{alts}
 
-Notes: keep it under 100 characters. The thumbnail already carries "26 m/s, TOP CORNER / NET BENDS 105 cm",
-so the title does not repeat the numbers; it carries the subject (goal net physics), the format (slow motion,
-five shots) and the hook (plain Python, no engine).
+Notes
+- Keep it under 100 characters, and put the hook inside the first 30 to 35: a phone cuts the rest.
+- The thumbnail already says "26 m/s, TOP CORNER / NET BENDS 105 cm", so the title owns the surprise (the whole
+  net is one piece of cloth) and the format, not the numbers. Alternative 1 is the exception: 94 km/h is the same
+  shot in the unit a football viewer thinks in, so it reads as new information.
+- "My game" in alternative 4 is honest: the physics is a port of the Peil 28 goal net.
+- Change one thing at a time (title or thumbnail, never both) and compare click-through in Studio after a week.
 """)
     open(f"{OUT}/tags.txt", "w").write(TAGS + "\n")
     open(f"{OUT}/pinned_comment.txt", "w").write(PINNED + "\n")
@@ -132,11 +144,11 @@ five shots) and the hook (plain Python, no engine).
     thumb_kb = f"{os.path.getsize(thumb) // 1024} kB" if os.path.exists(thumb) else "run thumbnail.py first"
     open(f"{OUT}/CHECKLIST.md", "w").write(f"""# YouTube upload checklist: goal net film
 
-STATE (2026-12-28): final render, {total:.2f} s, 1920x1080, 60 fps, stereo AAC, `{os.path.relpath(FILM, OUT)}`.
+STATE (2026-12-28): final render, {total:.2f} s, 1920x1080, 60 fps, stereo AAC, `{FILM}`.
 Five shots at 26 / 20 / 9 / 22 / 24 m/s, each live then in slow motion.
 
 Before you upload
-- [ ] Video: `{os.path.relpath(FILM, OUT)}`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
+- [ ] Video: `{FILM}`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
 - [ ] Thumbnail: `thumbnail.jpg` (1280x720, {thumb_kb}; the limit is 2 MB). Two other headline treatments are in `alternates/`.
 - [ ] Title: first line of `title.txt`. Description: `description.txt` (chapters are in it). Tags: `tags.txt`.
 - [ ] Repo link in the description: https://github.com/bstudios32/net-goal-physics . Open it in a private window before publishing to check it is public.
@@ -173,7 +185,7 @@ Build it again after any change to the film:
     python thumbnail.py            # redraws the pictures from the simulation (about a minute)
     python youtube_pack.py         # rewrites the text files from track.py's timeline
 
-The film itself stays at `../goal-net-peil28.mp4` (not copied here).
+The film itself stays where it was rendered, `../goal-net-peil28.mp4` in the project (not copied here).
 """)
     print("written", OUT, "chapters:", ", ".join(t for t, _ in rows))
 

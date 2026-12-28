@@ -1,10 +1,10 @@
 # YouTube upload checklist: goal net film
 
-STATE (2026-12-28): final render, 38.08 s, 1920x1080, 60 fps, stereo AAC, `../goal-net-peil28.mp4`.
+STATE (2026-12-28): final render, 38.08 s, 1920x1080, 60 fps, stereo AAC, `goal-net-peil28.mp4`.
 Five shots at 26 / 20 / 9 / 22 / 24 m/s, each live then in slow motion.
 
 Before you upload
-- [ ] Video: `../goal-net-peil28.mp4`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
+- [ ] Video: `goal-net-peil28.mp4`. If you re-render the film, run `python youtube_pack.py` again (chapters come from the edit).
 - [ ] Thumbnail: `thumbnail.jpg` (1280x720, 229 kB; the limit is 2 MB). Two other headline treatments are in `alternates/`.
 - [ ] Title: first line of `title.txt`. Description: `description.txt` (chapters are in it). Tags: `tags.txt`.
 - [ ] Repo link in the description: https://github.com/bstudios32/net-goal-physics . Open it in a private window before publishing to check it is public.
