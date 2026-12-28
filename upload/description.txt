@@ -34,8 +34,8 @@ The net physics is a small Python package, no engine needed:
     python render.py out.mp4        # JOBS=4 uses more processes
     python sim.py                   # the numbers, no pictures
 
-It is a numpy port of the goal-net code in the Peil 28 GAA game (Unity C#: NetCloth.cs, GoalNet.cs, NetSide.cs, NetBox.cs).
-[repo link: paste the GitHub URL here before publishing, or delete this line]
+It is a numpy port of the goal-net code in the Peil 28 GAA game (Unity C#: NetCloth.cs, GoalNet.cs, NetSide.cs, NetBox.cs). MIT licensed.
+Code: https://github.com/bstudios32/goal-net-physics
 
 CREDITS
 Sounds: Mixkit (mixkit.co), used in the film and not redistributed; CC0 stand-ins by Kenney (kenney.nl) and adbertiser-sfx.

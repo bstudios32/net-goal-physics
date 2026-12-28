@@ -44,3 +44,8 @@ Space is in metres: x across the goal (6.5), y up (crossbar 2.5), z from the bac
 - `sounds/cc0`: Kenney (kenney.nl) and adbertiser-sfx, both CC0.
 - `sounds/mixkit`: downloaded, not included. Mixkit's licence allows use in a video but not passing on the files.
 - `fonts`: Roboto, by Google (Apache 2.0, see `fonts/LICENSE.txt`).
+
+## Licence
+
+MIT for the code: see `LICENSE`. The two Roboto fonts are Apache 2.0 (`fonts/LICENSE.txt`), the `sounds/cc0`
+clips are CC0, and `sounds/mixkit` is downloaded for the film only and never included.
