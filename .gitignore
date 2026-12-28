@@ -5,3 +5,4 @@ __pycache__/
 !sounds/cc0/*.wav
 v1/
 render.log
+.DS_Store
